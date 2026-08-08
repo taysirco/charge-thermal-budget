@@ -1,0 +1,10 @@
+[package]
+name = "charge-thermal-budget"
+version = "0.1.0"
+edition = "2021"
+description = "Steady-state thermal model for compact chargers: why sustained output is set by surface area, not by the rated wattage."
+license = "MIT"
+repository = "https://github.com/taysirco/charge-thermal-budget"
+keywords = ["thermal", "charger", "gan", "power", "cooling"]
+categories = ["science", "embedded"]
+readme = "README.md"
